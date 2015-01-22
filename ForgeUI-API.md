@@ -1,0 +1,5 @@
+* API_RegisterAddon       (tAddon)
+* API_AddItemButton       (tAddon, strDisplayName, tOptions)
+* API_RegisterWindow      (tAddon, wndControl, strName, tOptions)
+* API_RegisterColorBox    (tAddon, wndControl, tSettings, sValue, bAlpha, strCallback)
+* API_ColorBoxChange      (tAddon, wndControl, tSettings, sValue, bOverwrite, bAlpha)
