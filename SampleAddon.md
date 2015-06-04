@@ -48,6 +48,8 @@ end
 
 function ForgeUI_SampleAddon:ForgeAPI_LoadSettings() -- load settings here
 	Print("ForgeAPI_LoadSettings")
+
+	Print("Profile variable: " .. tostring(self._DB.profile.bTest))
 end
 
 function ForgeUI_SampleAddon:ForgeAPI_PopulateOptions()
