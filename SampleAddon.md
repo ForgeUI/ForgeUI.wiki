@@ -75,3 +75,5 @@ end
 -----------------------------------------------------------------------------------------------
 F:API_NewAddon(ForgeUI_SampleAddon) -- register your addon at the end of the lua script
 ````
+
+[SampleAddon download](https://drive.google.com/open?id=0B2xgwIDVwqcUbjVQMVZxMW1nUjg&authuser=0)
