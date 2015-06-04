@@ -25,4 +25,4 @@ function MyAddon:ForgeAPI_Init()
 end
 ````
 
-List of all **ForgeAPI** function and their description: link
+List of all **ForgeAPI** function and their description: [link](https://github.com/ForgeUI/ForgeUI/wiki/ForgeAPI)
