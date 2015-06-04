@@ -1,5 +1,3 @@
-# ForgeUI API
-
 **ForgeUI** uses two types of **API**. Classical API which functions are stored in public table **ForgeLibs** and **ForgeAPI**, which is called automatically from core to ForgeUI addons/modules.
 
 ### ForgeLibs
