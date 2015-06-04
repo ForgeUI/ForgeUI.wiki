@@ -1,1 +1,0 @@
-[SampleAddon download](https://drive.google.com/open?id=0B2xgwIDVwqcUbjVQMVZxMW1nUjg&authuser=0)
