@@ -9,7 +9,7 @@ local F = _G["ForgeLibs"]["ForgeUI"] -- ForgeUI API
 local G = _G["ForgeLibs"]["ForgeGUI"] -- ForgeUI GUI library
 ````
 
-**F** is table of all general APIs. You can find list all functions here: link
+**F** is table of all general APIs. You can find list all functions here: [link](https://github.com/ForgeUI/ForgeUI/wiki/ForgeLibs)
 
 **G** is table of APIs for working with graphical interface. Adding elements to main **ForgeUI** window, reskinning elements of other addons, ...
 
