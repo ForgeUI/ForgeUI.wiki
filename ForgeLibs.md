@@ -12,9 +12,15 @@ F:API_NewModule(tModule, tParams)
 ````lua
 F:API_GetAddon(strName)
 ````
+* strName - name of the addon
+* returns addon registered into ForgeUI. same functionality as Apollo.GetAddon(strName)
+
 ````lua
 F:API_GetModule(strName)
 ````
+* strName - name of the module
+* returns module registered into ForgeUI unless its private
+
 ````lua
 F:API_GetNamespace(strName)
 ````
