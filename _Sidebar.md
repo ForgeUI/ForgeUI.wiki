@@ -1,5 +1,5 @@
 [Home](https://github.com/ForgeUI/ForgeUI/wiki)
 * [API](https://github.com/ForgeUI/ForgeUI/wiki/API)
- * [ForgeLibs](https://github.com/ForgeUI/ForgeUI/wiki/ForgeLibs)
+ * [F](https://github.com/ForgeUI/ForgeUI/wiki/ForgeLibs)
  * [ForgeAPI](https://github.com/ForgeUI/ForgeUI/wiki/ForgeAPI)
 * [Sample addon](https://github.com/ForgeUI/ForgeUI/wiki/SampleAddon)
