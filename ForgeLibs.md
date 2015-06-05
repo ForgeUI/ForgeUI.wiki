@@ -27,3 +27,14 @@ F:API_RegisterNamespaceDefaults(o, tDefaults)
 * Register/overrides defaults of namespace in main database
 * o - instance of addon/module. this determine namespace
 * tDefaults - table of default settings. usually called 'tSettings'
+
+````lua
+F:API_GetStratum(strName)
+````
+* strName - "World", "HudLow", "Hud" or "HudHigh"
+* used as a parent window for all window elements which has mover associated with them
+
+````lua
+F:API_GetStrata()
+````
+* returns list of all ForgeUI stratum names
