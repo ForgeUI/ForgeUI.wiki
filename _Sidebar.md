@@ -2,4 +2,5 @@
 * [API](https://github.com/ForgeUI/ForgeUI/wiki/API)
  * [F - Main API](https://github.com/ForgeUI/ForgeUI/wiki/F-(main-ForgeUI-API-library))
  * [ForgeAPI](https://github.com/ForgeUI/ForgeUI/wiki/ForgeAPI)
+ * [Events & Callbacks](https://github.com/ForgeUI/ForgeUI/wiki/Events-&-Callbacks)
 * [Sample addon](https://github.com/ForgeUI/ForgeUI/wiki/SampleAddon)
